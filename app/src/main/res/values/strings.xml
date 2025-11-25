@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">cs501_ia6_5</string>
+
+    <!-- Google Maps Android API key -->
+    <string name="google_maps_key">AIzaSyAuITkDI5dDmzOtJg9hzx4Js5UIoqq39hY</string>
+    <string name="address_will_appear_here">Address will appear here</string>
+</resources>
